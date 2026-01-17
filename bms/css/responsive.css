@@ -1,0 +1,323 @@
+/* 
+* Government Boys Middle School - Responsive Stylesheet
+* This stylesheet contains responsive styles for different screen sizes
+*/
+
+/* ===== MEDIUM DEVICES (TABLETS) ===== */
+@media screen and (max-width: 992px) {
+  /* Base Typography */
+  h1 {
+    font-size: 2.2rem;
+  }
+  
+  h2 {
+    font-size: 1.8rem;
+  }
+  
+  h3 {
+    font-size: 1.3rem;
+  }
+  
+  /* Header */
+  .logo-container {
+    margin-bottom: var(--spacing-sm);
+  }
+  
+  .school-name h1 {
+    font-size: 1.3rem;
+  }
+  
+  /* Hero Section */
+  .hero h2 {
+    font-size: 2.2rem;
+  }
+  
+  /* Motto Section */
+  .motto-content {
+    flex-direction: column;
+  }
+  
+  /* Headmaster Section */
+  .headmaster-content {
+    flex-direction: column;
+  }
+  
+  .headmaster-image {
+    margin-bottom: var(--spacing-lg);
+  }
+  
+  /* History Section */
+  .history-content {
+    flex-direction: column;
+  }
+  
+  .history-image {
+    margin-bottom: var(--spacing-lg);
+  }
+  
+  /* Mission & Vision */
+  .mission-vision-grid {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-xl);
+  }
+  
+  /* Timeline */
+  .timeline::after {
+    left: 31px;
+  }
+  
+  .timeline-item {
+    width: 100%;
+    padding-left: 70px;
+    padding-right: 0;
+  }
+  
+  .timeline-item:nth-child(even) {
+    left: 0;
+  }
+  
+  .timeline-date {
+    left: -5px !important;
+    width: 60px;
+    height: 60px;
+    font-size: 0.9rem;
+  }
+  
+  /* Curriculum */
+  .curriculum-content {
+    flex-direction: column-reverse;
+  }
+  
+  .curriculum-image {
+    margin-bottom: var(--spacing-lg);
+  }
+  
+  /* Timetable */
+  .timetable-table th, .timetable-table td {
+    padding: var(--spacing-xs);
+    font-size: 0.8rem;
+  }
+  
+  /* Admission */
+  .intro-content {
+    flex-direction: column-reverse;
+  }
+  
+  .intro-image {
+    margin-bottom: var(--spacing-lg);
+  }
+  
+  /* Form */
+  .form-row {
+    flex-direction: column;
+    gap: var(--spacing-md);
+  }
+}
+
+/* ===== SMALL DEVICES (LANDSCAPE PHONES) ===== */
+@media screen and (max-width: 768px) {
+  /* Base Typography */
+  h1 {
+    font-size: 2rem;
+  }
+  
+  h2 {
+    font-size: 1.6rem;
+  }
+  
+  /* Header */
+  .logo-container {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .logo {
+    margin-right: 0;
+    margin-bottom: var(--spacing-sm);
+  }
+  
+  nav {
+    flex-direction: column;
+  }
+  
+  .mobile-menu-btn {
+    display: block;
+    position: absolute;
+    top: 20px;
+    right: 20px;
+  }
+  
+  .nav-menu {
+    flex-direction: column;
+    width: 100%;
+    text-align: center;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height var(--transition-normal);
+  }
+  
+  .nav-menu.active {
+    max-height: 500px;
+  }
+  
+  .nav-menu li {
+    margin: 0;
+  }
+  
+  .nav-menu a {
+    display: block;
+    padding: var(--spacing-sm) 0;
+    border-bottom: 1px solid var(--light-gray);
+  }
+  
+  /* Hero Section */
+  .hero {
+    padding: var(--spacing-xl) 0;
+  }
+  
+  .hero h2 {
+    font-size: 1.8rem;
+  }
+  
+  .hero p {
+    font-size: 1rem;
+  }
+  
+  /* News & Events */
+  .news-card {
+    flex-direction: column;
+  }
+  
+  .news-date {
+    flex-direction: row;
+    justify-content: center;
+    padding: var(--spacing-sm);
+    min-width: auto;
+  }
+  
+  .day {
+    font-size: 1.5rem;
+    margin-right: var(--spacing-xs);
+  }
+  
+  /* Staff */
+  .staff-image {
+    height: 200px;
+  }
+  
+  /* Video Gallery */
+  .video-container {
+    grid-template-columns: 1fr;
+  }
+  
+  /* Date Cards */
+  .date-card {
+    flex-direction: column;
+  }
+  
+  .date {
+    flex-direction: row;
+    width: 100%;
+    justify-content: center;
+    padding: var(--spacing-sm);
+  }
+  
+  .month {
+    margin-left: var(--spacing-xs);
+  }
+  
+  /* Footer */
+  .footer-content {
+    gap: var(--spacing-lg);
+  }
+}
+
+/* ===== EXTRA SMALL DEVICES (PORTRAIT PHONES) ===== */
+@media screen and (max-width: 576px) {
+  /* Base Typography */
+  h1 {
+    font-size: 1.8rem;
+  }
+  
+  h2 {
+    font-size: 1.5rem;
+  }
+  
+  h3 {
+    font-size: 1.2rem;
+  }
+  
+  /* Header */
+  .school-name h1 {
+    font-size: 1.2rem;
+  }
+  
+  /* Hero Section */
+  .hero h2 {
+    font-size: 1.6rem;
+  }
+  
+  /* Highlights */
+  .highlight-icon {
+    width: 60px;
+    height: 60px;
+  }
+  
+  .highlight-icon i {
+    font-size: 1.5rem;
+  }
+  
+  /* Gallery */
+  .gallery-container {
+    grid-template-columns: 1fr;
+  }
+  
+  /* Filter Buttons */
+  .filter-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .filter-btn {
+    width: 100%;
+    margin-bottom: var(--spacing-xs);
+  }
+  
+  /* Info Cards */
+  .info-icon {
+    width: 60px;
+    height: 60px;
+  }
+  
+  .info-icon i {
+    font-size: 1.5rem;
+  }
+  
+  /* Social Links */
+  .social-link {
+    width: 40px;
+    height: 40px;
+  }
+  
+  .social-link i {
+    font-size: 1rem;
+  }
+  
+  /* Tables */
+  .timetable-table, .fee-table, .staff-table, .calendar-table {
+    font-size: 0.8rem;
+  }
+  
+  /* Timetable Tabs */
+  .timetable-tabs {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .tab-btn {
+    width: 100%;
+    margin-bottom: var(--spacing-xs);
+    margin-left: 0;
+    margin-right: 0;
+  }
+}
